@@ -1,6 +1,6 @@
 Welcome to the Soto_AddressBook wiki!
 
-# I tried to highlight the sections but could not ### 
+
 # Section A 
 
 ## A.1)State of System: 
